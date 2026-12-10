@@ -37,10 +37,11 @@ caso, vuelva a clonar: `git clone --depth 1 <url>` y compruebe de nuevo.
 equivocado.
 
 ```bash
-cd /ruta/a/JPINEDAMAESTRIA
+cd /ruta/a/AuricNet
 source .venv/bin/activate
 python -c "import afdet; print(afdet.__file__)"
 ```
+
 
 Los experimentos añaden la raíz del repositorio a `sys.path` por su cuenta, así
 que `python experimentos/01_ver_un_ecg.py` funciona desde la raíz. Lo que no

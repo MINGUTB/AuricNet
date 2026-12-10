@@ -23,8 +23,8 @@ registro se clasifica en 0,21 s de mediana en CPU.
 ## Instalación
 
 ```bash
-git clone https://github.com/<usuario>/JPINEDAMAESTRIA.git
-cd JPINEDAMAESTRIA
+git clone https://github.com/MINGUTB/AuricNet.git
+cd AuricNet
 
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate

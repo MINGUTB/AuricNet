@@ -42,8 +42,8 @@ sistema parte por parte.
 ## Empezar en cinco minutos
 
 ```bash
-git clone https://github.com/<usuario>/JPINEDAMAESTRIA.git
-cd JPINEDAMAESTRIA
+git clone https://github.com/MINGUTB/AuricNet.git
+cd AuricNet
 
 python -m venv .venv && source .venv/bin/activate   # en Windows: .venv\Scripts\activate
 pip install -r requirements.txt

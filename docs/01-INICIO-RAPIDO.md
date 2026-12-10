@@ -9,8 +9,8 @@ Si solo va a hacer una cosa con este repositorio, haga esta.
 ## Paso 1 · Clonar e instalar
 
 ```bash
-git clone https://github.com/<usuario>/JPINEDAMAESTRIA.git
-cd JPINEDAMAESTRIA
+git clone https://github.com/MINGUTB/AuricNet.git
+cd AuricNet
 
 python -m venv .venv
 source .venv/bin/activate          # en Windows: .venv\Scripts\activate
@@ -24,6 +24,7 @@ uno**; el repositorio no usa Git LFS, así que un clon normal los trae enteros:
 ```bash
 ls -lh modelos/entregable/best.pt modelos/derivacion_ii/best.pt
 ```
+
 
 ## Paso 2 · Comprobar que todo está
 
