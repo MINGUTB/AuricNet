@@ -42,7 +42,7 @@ sistema parte por parte.
 ## Empezar en cinco minutos
 
 ```bash
-git clone https://github.com/<usuario>/JPINEDAMAESTRIA.git
+git clone https://github.com/MINGUTB/AuricNet.git
 cd JPINEDAMAESTRIA
 
 python -m venv .venv && source .venv/bin/activate   # en Windows: .venv\Scripts\activate
