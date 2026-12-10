@@ -49,7 +49,7 @@ Lo que NO puede recibir aqui es un PDF o una foto de un ECG impreso: la
 digitalizacion de papel vive en el pipeline de Python (afdet/image_io.py) y no
 es portable al navegador. Para eso esta la version con servidor:
 
-    cd af_detection
+    cd AuricNet
     python -m webapp.app --task afib_vs_rest
 
 

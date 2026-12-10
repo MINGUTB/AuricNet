@@ -12,7 +12,7 @@ authors:
     given-names: José David
     affiliation: Universidad Tecnológica de Bolívar
     country: CO
-repository-code: 'https://github.com/<usuario>/JPINEDAMAESTRIA'
+repository-code: 'https://github.com/MINGUTB/AuricNet'
 abstract: >-
   Herramienta de apoyo diagnóstico que recibe un electrocardiograma de 12
   derivaciones en cuatro formatos de entrada -CSV de señal, DICOM de forma

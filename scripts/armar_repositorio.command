@@ -45,7 +45,7 @@ det()   { printf '        %s%s%s\n' "$GRIS" "$1" "$FIN"; }
 titulo(){ printf '\n%s\n%s\n' "$1" "$(printf '%*s' "${#1}" '' | tr ' ' '-')"; }
 
 echo "========================================================================"
-echo "Armar el repositorio JPINEDAMAESTRIA"
+echo "Armar el repositorio AuricNet"
 echo "========================================================================"
 echo "  repositorio: $REPO"
 echo "  origen:      $ORIGEN"
