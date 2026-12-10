@@ -37,7 +37,7 @@ caso, vuelva a clonar: `git clone --depth 1 <url>` y compruebe de nuevo.
 equivocado.
 
 ```bash
-cd /ruta/a/AuricNet
+cd /ruta/a/JPINEDAMAESTRIA
 source .venv/bin/activate
 python -c "import afdet; print(afdet.__file__)"
 ```

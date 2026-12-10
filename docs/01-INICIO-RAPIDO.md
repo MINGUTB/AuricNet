@@ -9,8 +9,8 @@ Si solo va a hacer una cosa con este repositorio, haga esta.
 ## Paso 1 · Clonar e instalar
 
 ```bash
-git clone https://github.com/MINGUTB/AuricNet.git
-cd AuricNet
+git clone https://github.com/<usuario>/JPINEDAMAESTRIA.git
+cd JPINEDAMAESTRIA
 
 python -m venv .venv
 source .venv/bin/activate          # en Windows: .venv\Scripts\activate
