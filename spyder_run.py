@@ -18,7 +18,7 @@ from pathlib import Path
 
 # --- Localiza la carpeta del proyecto -----------------------------------------
 # Si mueves el proyecto o lo llevas a otro equipo, escribe la ruta a mano aquí:
-PROJECT_DIR = None          # p. ej. r"C:\Users\ingeg\Documentos\af_detection"
+PROJECT_DIR = None          # p. ej. r"C:\Users\ingeg\Documentos\AuricNet"
 
 if PROJECT_DIR is None:
     candidatos = []
@@ -27,14 +27,14 @@ if PROJECT_DIR is None:
     except NameError:                       # al ejecutar celda a celda
         pass
     candidatos.append(Path(os.getcwd()))
-    candidatos.append(Path(os.getcwd()) / "af_detection")
+    candidatos.append(Path(os.getcwd()) / "AuricNet")
     PROJECT_DIR = next(
         (c for c in candidatos if (c / "afdet" / "config.py").exists()), None)
 
 if PROJECT_DIR is None:
     raise RuntimeError(
         "No encuentro la carpeta del proyecto. Edita PROJECT_DIR arriba con la "
-        "ruta a la carpeta 'af_detection' (la que contiene la subcarpeta 'afdet')."
+        "ruta a la carpeta 'AuricNet' (la que contiene la subcarpeta 'afdet')."
     )
 
 PROJECT_DIR = Path(PROJECT_DIR)
